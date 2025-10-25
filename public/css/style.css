@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap');
+
+
+body {
+  font-family: 'Sigmar One';
+  background-color: #e9edea;
+  color: #3b302a;
+}
+
+.navbar {
+  background-color: #3e5643 !important;
+  border-bottom: 3px solid #d9b7b7;
+}
+
+.navbar-brand h1 {
+  color: #fdfaf8;
+  font-family: 'Gravitas One';
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+  color: #f5eae4 !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: #fff7f5 !important;
+}
+
+.card {
+  border-radius: 20px;
+  border: none;
+  background-color: #fdfaf8;
+  box-shadow: 0 4px 10px rgba(60, 80, 60, 0.15);
+  color: #3b302a;
+}
+
+.btn-primary {
+  background-color: #d9b7b7;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px;
+  color: #3b302a;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #e6c9c9;
+  color: #3b302a;
+}
+
+.btn-outline-secondary {
+  border-radius: 12px;
+  border: 1px solid #c8b7a6;
+  color: #3b302a;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f1e5df;
+  color: #3b302a;
+}
+
+.badge {
+  background-color: #c9d4c1 !important;
+  color: #4a3a36 !important;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.list-group-item {
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 5px;
+  color: #3b302a;
+  background-color: #f4f2f0;
+}
+
+.list-group-item.active {
+  background-color: #d9b7b7;
+  color: #3b302a;
+  font-weight: bold;
+}
+
+.icon-sm, .icon-md, .icon-lg, .fa-heart {
+  color:#fdfaf8;
+}
+
+.icon-sm { font-size: 2rem; }
+.icon-md { font-size: 3.5rem; }
+.icon-lg { font-size: 9rem; }
+.fa-heart { font-size: 1.5rem; }
+
+.image-lg {
+  width: 9rem;
+  height: 9rem;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.avatar-sm {
+  width: 2rem;
+  height: 2rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.grid-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.xsmall { font-size: 0.65rem; }
+
+.default-avatar {
+  box-shadow: 0 4px 10px rgba(60, 80, 60, 0.2);
+  background-color: #fdfaf8;
+}
+
+.default-avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(60, 80, 60, 0.25);
+}
+
+
+.nav-item {
+  width: 3.2rem;
+  height: 3.2rem;
+  color: #fdfaf8;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.avatar-md {
+  object-fit: cover;
+}
+
+.icon-md img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+.avatar-md:hover,
+.nav-item:hover,
+.icon-md:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(60, 80, 60, 0.25);
+}
+
